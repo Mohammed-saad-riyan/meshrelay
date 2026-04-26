@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MeshRelay</string>
+    <string name="title_activity_main">MeshRelay</string>
+    <string name="package_name">com.meshrelay.app</string>
+    <string name="custom_url_scheme">com.meshrelay.app</string>
+</resources>

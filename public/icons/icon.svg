@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- Mesh network nodes -->
+  <g fill="none" stroke="white" stroke-width="8" stroke-linecap="round">
+    <!-- Center node -->
+    <circle cx="256" cy="256" r="40" fill="white"/>
+
+    <!-- Outer nodes -->
+    <circle cx="140" cy="150" r="28" fill="white"/>
+    <circle cx="372" cy="150" r="28" fill="white"/>
+    <circle cx="140" cy="362" r="28" fill="white"/>
+    <circle cx="372" cy="362" r="28" fill="white"/>
+    <circle cx="256" cy="100" r="24" fill="white"/>
+    <circle cx="256" cy="412" r="24" fill="white"/>
+
+    <!-- Connection lines -->
+    <line x1="216" y1="256" x2="168" y2="178"/>
+    <line x1="296" y1="256" x2="344" y2="178"/>
+    <line x1="216" y1="256" x2="168" y2="334"/>
+    <line x1="296" y1="256" x2="344" y2="334"/>
+    <line x1="256" y1="216" x2="256" y2="124"/>
+    <line x1="256" y1="296" x2="256" y2="388"/>
+    <line x1="168" y1="150" x2="228" y2="106"/>
+    <line x1="344" y1="150" x2="284" y2="106"/>
+    <line x1="168" y1="362" x2="228" y2="406"/>
+    <line x1="344" y1="362" x2="284" y2="406"/>
+    <line x1="168" y1="150" x2="168" y2="334"/>
+    <line x1="344" y1="150" x2="344" y2="334"/>
+  </g>
+</svg>
